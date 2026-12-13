@@ -3,28 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sasidhar Varada | Embedded, Robotics & Edge AI Engineer</title>
+<title>Sasidhar Varada | Embedded Systems & Firmware Engineer</title>
 <meta name="description" content="Portfolio of Sasidhar Varada, embedded firmware and IoT engineer at IIIT Hyderabad.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --mask:#10294A; --mask-deep:#0A1C34; --trace:#1F4A78; --silk:#F1F5F9; --silk-dim:#B6C6DA; --gold:#7DD3FC; --gold-ink:#0A1C34; --panel:#143A63; --focus:#BAE6FD; --cyan:#E0F2FE; --line:#24507F; --pad:#E2E8F0; --glass:transparent; --bg:linear-gradient(160deg,#0A1C34 0%,#12355B 55%,#1B5A94 100%);
+  --mask:#0B2540; --mask-deep:#07182B; --trace:#1F4A78; --silk:#F1F5F9; --silk-dim:#B6C6DA; --gold:#7DD3FC; --gold-ink:#0A1C34; --panel:#143A63; --focus:#BAE6FD; --cyan:#E0F2FE; --line:#24507F; --pad:#E2E8F0; --glass:transparent; --bg:radial-gradient(900px 520px at 88% -5%,rgba(56,189,248,.14),transparent 60%),radial-gradient(760px 520px at -5% 40%,rgba(59,130,246,.12),transparent 60%),linear-gradient(145deg,#07182B 0%,#0B2540 52%,#123E63 100%);
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme: light){
   :root:not([data-theme="dark"]){
-    --mask:#EEF4FC; --mask-deep:#E2ECF8; --trace:#C3D5EC; --silk:#0F213D; --silk-dim:#4A5F7D; --gold:#1D4ED8; --gold-ink:#FFFFFF; --panel:#FFFFFF; --focus:#0369A1; --cyan:#0EA5E9; --line:#CFDDF0; --pad:#334155; --glass:transparent; --bg:linear-gradient(160deg,#F7FAFF 0%,#E8F1FC 55%,#D5E5F9 100%);
+    --mask:#EEF4FC; --mask-deep:#E2ECF8; --trace:#C3D5EC; --silk:#0F213D; --silk-dim:#4A5F7D; --gold:#1D4ED8; --gold-ink:#FFFFFF; --panel:#FFFFFF; --focus:#0369A1; --cyan:#0EA5E9; --line:#CFDDF0; --pad:#334155; --glass:transparent; --bg:radial-gradient(900px 520px at 88% -5%,rgba(14,165,233,.10),transparent 60%),radial-gradient(760px 520px at -5% 40%,rgba(59,130,246,.08),transparent 60%),linear-gradient(145deg,#FFFFFF 0%,#F3F8FE 52%,#E6F0FB 100%);
   }
 }
 :root[data-theme="light"]{
-  --mask:#EEF4FC; --mask-deep:#E2ECF8; --trace:#C3D5EC; --silk:#0F213D; --silk-dim:#4A5F7D; --gold:#1D4ED8; --gold-ink:#FFFFFF; --panel:#FFFFFF; --focus:#0369A1; --cyan:#0EA5E9; --line:#CFDDF0; --pad:#334155; --glass:transparent; --bg:linear-gradient(160deg,#F7FAFF 0%,#E8F1FC 55%,#D5E5F9 100%);
+  --mask:#EEF4FC; --mask-deep:#E2ECF8; --trace:#C3D5EC; --silk:#0F213D; --silk-dim:#4A5F7D; --gold:#1D4ED8; --gold-ink:#FFFFFF; --panel:#FFFFFF; --focus:#0369A1; --cyan:#0EA5E9; --line:#CFDDF0; --pad:#334155; --glass:transparent; --bg:radial-gradient(900px 520px at 88% -5%,rgba(14,165,233,.10),transparent 60%),radial-gradient(760px 520px at -5% 40%,rgba(59,130,246,.08),transparent 60%),linear-gradient(145deg,#FFFFFF 0%,#F3F8FE 52%,#E6F0FB 100%);
 }
 :root[data-theme="dark"]{
-  --mask:#10294A; --mask-deep:#0A1C34; --trace:#1F4A78; --silk:#F1F5F9; --silk-dim:#B6C6DA; --gold:#7DD3FC; --gold-ink:#0A1C34; --panel:#143A63; --focus:#BAE6FD; --cyan:#E0F2FE; --line:#24507F; --pad:#E2E8F0; --glass:transparent; --bg:linear-gradient(160deg,#0A1C34 0%,#12355B 55%,#1B5A94 100%);
+  --mask:#0B2540; --mask-deep:#07182B; --trace:#1F4A78; --silk:#F1F5F9; --silk-dim:#B6C6DA; --gold:#7DD3FC; --gold-ink:#0A1C34; --panel:#143A63; --focus:#BAE6FD; --cyan:#E0F2FE; --line:#24507F; --pad:#E2E8F0; --glass:transparent; --bg:radial-gradient(900px 520px at 88% -5%,rgba(56,189,248,.14),transparent 60%),radial-gradient(760px 520px at -5% 40%,rgba(59,130,246,.12),transparent 60%),linear-gradient(145deg,#07182B 0%,#0B2540 52%,#123E63 100%);
 }
 *,*::before,*::after{box-sizing:inherit}
 
@@ -43,7 +43,7 @@ body{
 body::before{
   content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
   background-image:radial-gradient(circle at 1px 1px, var(--trace) 1px, transparent 1.6px);
-  background-size:22px 22px;opacity:.55;
+  background-size:22px 22px;opacity:.28;
 }
 main,header,footer{position:relative;z-index:1}
 a{color:inherit}
@@ -312,6 +312,33 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @keyframes blink{50%{opacity:.25}}
 @media (prefers-reduced-motion: reduce){.board .led{animation:none}}
 
+
+/* ---- refinements ---- */
+section{padding:64px 0}
+@media (max-width:700px){section{padding:44px 0}}
+.sec-head{margin-bottom:28px}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px)}
+.tags-line{margin:10px 0 0;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:14px;color:var(--gold);letter-spacing:.02em}
+.intro{margin-top:20px;line-height:1.65}
+.board .tr{opacity:.9}
+.board .tr-under{opacity:.6}
+.nav ul a{position:relative;transition:color .15s}
+.nav ul a::after{content:"";position:absolute;left:10px;right:10px;bottom:4px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transition:transform .2s}
+.nav ul a:hover::after,.nav ul a:focus-visible::after{transform:scaleX(1)}
+.grid{gap:20px}
+.part{padding:22px 22px 20px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.part:hover{transform:translateY(-2px)}
+.part h3{margin:4px 0 8px;font-size:19px;line-height:1.3}
+.part p{color:var(--silk-dim);line-height:1.6;margin:0 0 14px}
+.part.star{border-color:color-mix(in srgb,var(--gold) 55%,var(--line)) !important}
+.feat{display:inline-block;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 50%,transparent);border-radius:4px;padding:1px 6px;margin-bottom:4px}
+.chips span{font-size:12px;padding:3px 8px;color:var(--silk)}
+.bom td{padding:12px 14px;vertical-align:top}
+.bom td:nth-child(2){font-weight:600;white-space:nowrap}
+.list.pub li{padding:12px 0;border-bottom:1px solid var(--line)}
+.badge{display:inline-block;margin-left:8px;font-size:11px;font-weight:600;padding:1px 7px;border-radius:10px;color:#16A34A;border:1px solid rgba(22,163,74,.45);vertical-align:2px}
+@media (prefers-reduced-motion: reduce){.part,.part:hover{transition:none;transform:none}}
+@media (max-width:600px){.id-row .role{white-space:normal}}
 </style>
 </head>
 <body>
@@ -349,10 +376,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         </div>
         <div class="id-text">
           <h1 id="name">Sasidhar<br>Varada</h1>
-          <p class="role">Embedded, robotics &amp; edge AI engineer</p>
+          <p class="role">Embedded Systems &amp; Firmware Engineer</p>
         </div>
       </div>
-      <p class="intro">M.S. by Research in ECE at IIIT Hyderabad and Research Assistant at the Smart City Research Center since 2021. I build hardware that works in the field: FreeRTOS firmware, sensor fusion and robot kinematics, edge ML on cameras and sensors, and digital twins that check every action before it reaches real pumps and valves. 3 papers (IoT 2026, FiCloud 2026, ICSA-C 2024).</p>
+      <p class="tags-line">RTOS &middot; IoT &middot; Robotics &middot; Edge AI</p>
+      <p class="intro">M.S. by Research in ECE at IIIT Hyderabad and Research Assistant at the Smart City Research Center. I write embedded firmware and build hardware that runs in the field: FreeRTOS devices, Wi-SUN and oneM2M networks, sensor fusion and robot kinematics, edge ML on cameras, and digital twins that check every action before it reaches real pumps and valves.</p>
       <div class="actions">
         <a class="btn primary" href="mailto:varadasasidhar03@gmail.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Email me</a>
         <a class="btn ghost" href="https://github.com/sasidharvarada" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub</a>
@@ -514,81 +542,81 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     </div>
 
     <div class="grid" id="grid">
-      <article class="part" data-c="fw net">
+      <article class="part star" data-c="fw net">
         <div class="rd">U2</div>
-        <h3>RTOS-based air quality device</h3>
+        <span class="feat">Featured</span><h3>RTOS-based air quality device</h3>
         <p>Production-grade FreeRTOS firmware with task scheduling, multi-sensor drivers and fault-tolerant telemetry for air-quality monitoring.</p>
         <div class="chips"><span>FreeRTOS</span><span>Embedded C/C++</span><span>ESP32</span></div>
       </article>
 
-      <article class="part" data-c="net">
+      <article class="part star" data-c="fw hw">
         <div class="rd">U3</div>
-        <h3>Wi-SUN utility node mesh</h3>
+        <span class="feat">Featured</span><h3>Self-adaptive digital twin demo board</h3>
+        <p>A Raspberry Pi digital twin driving ESP32 actuators, used to show simulation-driven control and predictive maintenance.</p>
+        <div class="chips"><span>Raspberry Pi</span><span>ESP32</span><span>Python</span></div>
+      </article>
+
+      <article class="part star" data-c="net">
+        <div class="rd">U4</div>
+        <span class="feat">Featured</span><h3>Wi-SUN utility node mesh</h3>
         <p>End-to-end Wi-SUN mesh of FFN and LFN nodes with SDS011, AHT10/11 and LDR sensors, plus remote relay control through a border router.</p>
         <div class="chips"><span>Wi-SUN FAN 1.1</span><span>Raspberry Pi</span></div>
       </article>
 
-      <article class="part" data-c="sw net">
-        <div class="rd">U4</div>
-        <h3>Retrofit smart water meter</h3>
+      <article class="part star" data-c="fw hw">
+        <div class="rd">U5</div>
+        <span class="feat">Featured</span><h3>Portable RS485 / Modbus test device</h3>
+        <p>Handheld FreeRTOS tool with OLED and buttons to query any Modbus RTU device in the field, with CRC-16 on every frame and all serial settings set from a menu.</p>
+        <div class="chips"><span>Embedded C</span><span>FreeRTOS</span><span>RS485</span></div>
+      </article>
+
+      <article class="part star" data-c="rb">
+        <div class="rd">U6</div>
+        <span class="feat">Featured</span><h3>Dual-arm pick-and-place robot</h3>
+        <p>Two 5-servo arms pick colour-coded objects. A fixed top camera finds them with OpenCV HSV, and ROS 2 nodes for vision, waypoints and geometric IK drive an Arduino Mega.</p>
+        <div class="chips"><span>ROS 2 Humble</span><span>OpenCV</span><span>Arduino Mega</span></div>
+      </article>
+
+      <article class="part star" data-c="sw net">
+        <div class="rd">U7</div>
+        <span class="feat">Featured</span><h3>Retrofit smart water meter</h3>
         <p>A camera module that clips onto analog water meters, reads the register with an on-device ML/CV model and streams readings to oneM2M and ThingSpeak.</p>
         <div class="chips"><span>Edge ML/CV</span><span>oneM2M</span><span>ThingSpeak</span></div>
       </article>
 
       <article class="part" data-c="hw">
-        <div class="rd">U5</div>
+        <div class="rd">U8</div>
         <h3>Hardware test jig &amp; custom PCB</h3>
         <p>Multi-port interface PCB for automated embedded hardware testing via Raspberry Pi, housed in a custom 3D-printed enclosure.</p>
         <div class="chips"><span>KiCad</span><span>Raspberry Pi</span><span>Fusion 360</span></div>
       </article>
 
       <article class="part" data-c="hw fw">
-        <div class="rd">U6</div>
+        <div class="rd">U9</div>
         <h3>Flexible smart insole</h3>
         <p>Wearable gait analysis with nine Velostat pressure sensors, sending data wirelessly to a live heatmap.</p>
         <div class="chips"><span>Arduino Nano 33 IoT</span><span>Velostat</span><span>Python</span></div>
       </article>
 
-      <article class="part" data-c="fw hw">
-        <div class="rd">U7</div>
-        <h3>Self-adaptive digital twin demo board</h3>
-        <p>A Raspberry Pi digital twin driving ESP32 actuators, used to show simulation-driven control and predictive maintenance.</p>
-        <div class="chips"><span>Raspberry Pi</span><span>ESP32</span><span>Python</span></div>
-      </article>
-
       <article class="part" data-c="rb hw">
-        <div class="rd">U8</div>
+        <div class="rd">U10</div>
         <h3>Mobile air-quality mapping rover</h3>
         <p>Bluetooth-controlled rover with servo steering and rear drive that carries air-quality sensors across 2 to 3 rooms every 1 to 2 hours and builds spatial AQ heatmaps, replacing several fixed nodes.</p>
         <div class="chips"><span>Arduino</span><span>Bluetooth</span><span>AQ sensors</span></div>
       </article>
 
-      <article class="part" data-c="rb">
-        <div class="rd">U9</div>
-        <h3>Dual-arm pick-and-place robot</h3>
-        <p>Two 5-servo arms pick colour-coded objects. A fixed top camera finds them with OpenCV HSV, and ROS 2 nodes for vision, waypoints and geometric IK drive an Arduino Mega.</p>
-        <div class="chips"><span>ROS 2 Humble</span><span>OpenCV</span><span>Arduino Mega</span></div>
-      </article>
-
       <article class="part" data-c="rb sig">
-        <div class="rd">U10</div>
+        <div class="rd">U11</div>
         <h3>Mobile robot sensor fusion</h3>
         <p>Rebuilt a tracked robot's 2D path by fusing wheel encoders, gyro and magnetometer with a Kalman filter, plus 2D LiDAR mapping and a Grashof four-bar linkage in Fusion 360.</p>
         <div class="chips"><span>Python</span><span>Kalman filter</span><span>IMU</span><span>LiDAR</span></div>
       </article>
 
       <article class="part" data-c="rb hw">
-        <div class="rd">U11</div>
+        <div class="rd">U12</div>
         <h3>Theo Jansen walking mechanism</h3>
         <p>Solved the loop-closure kinematics of the legged linkage with Newton-Raphson to trace the foot path, then 3D printed and assembled the leg.</p>
         <div class="chips"><span>Kinematics</span><span>Python</span><span>Fusion 360</span></div>
-      </article>
-
-      <article class="part" data-c="fw hw">
-        <div class="rd">U12</div>
-        <h3>Portable RS485 / Modbus test device</h3>
-        <p>Handheld FreeRTOS tool with OLED and buttons to query any Modbus RTU device in the field, with CRC-16 on every frame and all serial settings set from a menu.</p>
-        <div class="chips"><span>Embedded C</span><span>FreeRTOS</span><span>RS485</span></div>
       </article>
 
       <article class="part" data-c="sig">
@@ -666,13 +694,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <table class="bom">
         <thead><tr><th scope="col">Ref</th><th scope="col">Group</th><th scope="col">Parts</th></tr></thead>
         <tbody>
-          <tr><td>R1</td><td>Programming</td><td>C, Python, Verilog</td></tr>
-          <tr><td>R2</td><td>Embedded &amp; hardware</td><td>ESP32, STM32, Arduino, Raspberry Pi, Qualcomm QIDK, FreeRTOS, PCB design, sensor integration</td></tr>
-          <tr><td>R3</td><td>Protocols</td><td>UART, SPI, I2C, RS485, Modbus RTU, MQTT, HTTP, WebSockets, oneM2M, Wi-SUN</td></tr>
-          <tr><td>R4</td><td>Software &amp; tools</td><td>Linux, Git, Docker, FastAPI, Kafka, MATLAB, ROS 2, OpenCV, Fusion 360, KiCad</td></tr>
+          <tr><td>R1</td><td>Embedded &amp; hardware</td><td>ESP32, STM32, Raspberry Pi, Arduino, EFR32, FreeRTOS, device drivers, PCB design (KiCad)</td></tr>
+          <tr><td>R2</td><td>Programming</td><td>Embedded C, Python</td></tr>
+          <tr><td>R3</td><td>Protocols</td><td>UART, SPI, I2C, RS485, Modbus RTU, MQTT, HTTP, oneM2M, Wi-SUN</td></tr>
+          <tr><td>R4</td><td>Robotics &amp; edge AI</td><td>ROS 2, OpenCV, robot kinematics, Kalman filter, edge ML on cameras</td></tr>
           <tr><td>R5</td><td>VLSI</td><td>Verilog, Yosys, LibreLane, ngspice, Cadence Virtuoso, SKY130</td></tr>
-          <tr><td>R6</td><td>Spoken languages</td><td>English, Telugu, Hindi</td></tr>
-        </tbody>
+          <tr><td>R6</td><td>Tools</td><td>Linux, Git, Docker, MATLAB, Fusion 360</td></tr>
+          <tr><td>R7</td><td>Spoken languages</td><td>English, Telugu, Hindi</td></tr>
+          </tbody>
       </table>
     </div>
   </div>
@@ -688,9 +717,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div class="rr-pubs" id="publications">
         <h3 class="sub">Publications</h3>
         <ul class="list pub">
-          <li><span class="venue">IoT 2026</span><div class="t">Digital Twins for Uncertainty Mitigation in Self-Adaptive Smart City IoT Systems</div><div class="muted" style="font-size:14px;margin-top:4px">Digital twin inside the MAPE-K loop checks each action before it reaches hardware. Recovery error down 66–71%, actuation cost down 46–71%.</div></li>
-          <li><span class="venue">FiCloud 2026</span><div class="t">Performance Evaluation of Interoperability and Control Implementation for IoT-Based Smart Spaces</div><div class="muted" style="font-size:14px;margin-top:4px">oneM2M vs direct control with a hysteresis FSM controller. OM2M averaged 120 ms vs 193 ms direct, error-free up to 20 requests/s.</div></li>
-          <li><span class="venue">ICSA-C 2024</span><div class="t">Architecting Digital Twin for Smart City Systems: A Case Study</div><div class="muted" style="font-size:14px;margin-top:4px">Five-tier water network twin (oneM2M, Kafka, databases, dashboard): 800 ms actuation round trip, over 95% simulation agreement.</div></li>
+          <li><span class="venue">IoT 2026</span><span class="badge">Published</span><div class="t">Digital Twins for Uncertainty Mitigation in Self-Adaptive Smart City IoT Systems</div><div class="muted" style="font-size:14px;margin-top:4px">Digital twin inside the MAPE-K loop checks each action before it reaches hardware. Recovery error down 66–71%, actuation cost down 46–71%.</div></li>
+          <li><span class="venue">FiCloud 2026</span><span class="badge">Published</span><div class="t">Performance Evaluation of Interoperability and Control Implementation for IoT-Based Smart Spaces</div><div class="muted" style="font-size:14px;margin-top:4px">oneM2M vs direct control with a hysteresis FSM controller. OM2M averaged 120 ms vs 193 ms direct, error-free up to 20 requests/s.</div></li>
+          <li><span class="venue">ICSA-C 2024</span><span class="badge">Published</span><div class="t">Architecting Digital Twin for Smart City Systems: A Case Study</div><div class="muted" style="font-size:14px;margin-top:4px">Five-tier water network twin (oneM2M, Kafka, databases, dashboard): 800 ms actuation round trip, over 95% simulation agreement.</div></li>
         </ul>
       </div>
 
